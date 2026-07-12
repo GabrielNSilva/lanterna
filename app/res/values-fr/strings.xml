@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lampe torche</string>
+    <string name="toggle">Allumer ou éteindre la lampe</string>
+    <string name="tap_on">Touchez pour allumer</string>
+    <string name="torch_on">Lampe allumée</string>
+    <string name="sos_running">SOS actif</string>
+    <string name="strobe_running">Stroboscope actif</string>
+    <string name="no_flash">Cet appareil n\'a pas de flash LED</string>
+    <string name="intensity">INTENSITÉ</string>
+    <string name="sos">SOS</string>
+    <string name="strobe">STROBO</string>
+    <string name="screen_section">UTILISER L\'ÉCRAN COMME LUMIÈRE</string>
+    <string name="screen_white">Plein écran</string>
+    <string name="screen_sos">SOS</string>
+    <string name="screen_strobe">Strobo</string>
+    <string name="screen_police">Police</string>
+    <string name="screen_hint">Glissez ↑↓ pour régler la luminosité</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lanterna</string>
+    <string name="toggle">Ligar ou desligar a lanterna</string>
+    <string name="tap_on">Toque para ligar</string>
+    <string name="torch_on">Lanterna ligada</string>
+    <string name="sos_running">SOS ativo</string>
+    <string name="strobe_running">Strobo ativo</string>
+    <string name="no_flash">Este aparelho não tem flash LED</string>
+    <string name="intensity">INTENSIDADE</string>
+    <string name="sos">SOS</string>
+    <string name="strobe">STROBO</string>
+    <string name="screen_section">USAR A TELA COMO LUZ</string>
+    <string name="screen_white">Tela cheia</string>
+    <string name="screen_sos">SOS</string>
+    <string name="screen_strobe">Strobo</string>
+    <string name="screen_police">Polícia</string>
+    <string name="screen_hint">Deslize ↑↓ para ajustar o brilho</string>
+</resources>

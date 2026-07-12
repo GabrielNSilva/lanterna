@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flashlight</string>
+    <string name="toggle">Turn the flashlight on or off</string>
+    <string name="tap_on">Tap to turn on</string>
+    <string name="torch_on">Flashlight on</string>
+    <string name="sos_running">SOS active</string>
+    <string name="strobe_running">Strobe active</string>
+    <string name="no_flash">This device has no LED flash</string>
+    <string name="intensity">INTENSITY</string>
+    <string name="sos">SOS</string>
+    <string name="strobe">STROBE</string>
+    <string name="screen_section">USE THE SCREEN AS LIGHT</string>
+    <string name="screen_white">Full screen</string>
+    <string name="screen_sos">SOS</string>
+    <string name="screen_strobe">Strobe</string>
+    <string name="screen_police">Police</string>
+    <string name="screen_hint">Swipe ↑↓ to adjust brightness</string>
+</resources>

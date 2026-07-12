@@ -1,0 +1,5 @@
+build/
+release.keystore
+Lanterna.apk
+Lanterna.apk.idsig
+.DS_Store

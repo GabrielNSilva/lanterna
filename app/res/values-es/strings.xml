@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Linterna</string>
+    <string name="toggle">Encender o apagar la linterna</string>
+    <string name="tap_on">Toca para encender</string>
+    <string name="torch_on">Linterna encendida</string>
+    <string name="sos_running">SOS activo</string>
+    <string name="strobe_running">Estrobo activo</string>
+    <string name="no_flash">Este dispositivo no tiene flash LED</string>
+    <string name="intensity">INTENSIDAD</string>
+    <string name="sos">SOS</string>
+    <string name="strobe">ESTROBO</string>
+    <string name="screen_section">USAR LA PANTALLA COMO LUZ</string>
+    <string name="screen_white">Pantalla completa</string>
+    <string name="screen_sos">SOS</string>
+    <string name="screen_strobe">Estrobo</string>
+    <string name="screen_police">Policía</string>
+    <string name="screen_hint">Desliza ↑↓ para ajustar el brillo</string>
+</resources>

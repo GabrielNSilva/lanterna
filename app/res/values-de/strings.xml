@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Taschenlampe</string>
+    <string name="toggle">Taschenlampe ein- oder ausschalten</string>
+    <string name="tap_on">Zum Einschalten tippen</string>
+    <string name="torch_on">Taschenlampe an</string>
+    <string name="sos_running">SOS aktiv</string>
+    <string name="strobe_running">Stroboskop aktiv</string>
+    <string name="no_flash">Dieses Gerät hat keinen LED-Blitz</string>
+    <string name="intensity">INTENSITÄT</string>
+    <string name="sos">SOS</string>
+    <string name="strobe">STROBO</string>
+    <string name="screen_section">BILDSCHIRM ALS LICHT VERWENDEN</string>
+    <string name="screen_white">Vollbild</string>
+    <string name="screen_sos">SOS</string>
+    <string name="screen_strobe">Strobo</string>
+    <string name="screen_police">Polizei</string>
+    <string name="screen_hint">Wische ↑↓ zum Anpassen der Helligkeit</string>
+</resources>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:paddingLeft="24dp"
+    android:paddingRight="24dp"
+    android:paddingTop="20dp"
+    android:paddingBottom="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textColor="@color/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.03"/>
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <ImageButton
+        android:id="@+id/power"
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:background="@drawable/power_bg"
+        android:src="@drawable/ic_power"
+        android:tint="@color/power_icon"
+        android:scaleType="fitCenter"
+        android:padding="58dp"
+        android:contentDescription="@string/toggle"/>
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/tap_on"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/chipSos"
+            style="@style/Chip"
+            android:text="@string/sos"/>
+
+        <TextView
+            android:id="@+id/chipStrobe"
+            style="@style/Chip"
+            android:layout_marginLeft="12dp"
+            android:text="@string/strobe"/>
+    </LinearLayout>
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <TextView
+        android:id="@+id/dimLabel"
+        style="@style/SectionLabel"
+        android:layout_gravity="start"
+        android:text="@string/intensity"/>
+
+    <SeekBar
+        android:id="@+id/dim"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="20dp"
+        android:paddingLeft="4dp"
+        android:paddingRight="4dp"
+        android:progressTint="@color/accent"
+        android:thumbTint="@color/accent"
+        android:progressBackgroundTint="@color/stroke"/>
+
+    <TextView
+        style="@style/SectionLabel"
+        android:layout_gravity="start"
+        android:text="@string/screen_section"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnScreenWhite"
+            style="@style/ScreenBtn"
+            android:text="@string/screen_white"/>
+
+        <TextView
+            android:id="@+id/btnScreenSos"
+            style="@style/ScreenBtn"
+            android:layout_marginLeft="10dp"
+            android:text="@string/screen_sos"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnScreenStrobe"
+            style="@style/ScreenBtn"
+            android:text="@string/screen_strobe"/>
+
+        <TextView
+            android:id="@+id/btnScreenPolice"
+            style="@style/ScreenBtn"
+            android:layout_marginLeft="10dp"
+            android:text="@string/screen_police"/>
+    </LinearLayout>
+</LinearLayout>
